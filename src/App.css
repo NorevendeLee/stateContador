@@ -1,0 +1,95 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+h1 {
+  font-size: 25px;
+}
+
+.button-container{ 
+  gap: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+ }
+
+ h1{
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center
+ }
+ 
+ button{
+  background-color: #5a5a5a
+  border: solid 2px rgb(134, 41, 221);
+ }
+
+ h2{
+  color: white;
+ }
+
+ span{
+  color: rgb(178, 103, 248);
+ }
+
+ .contador-container{
+  border: solid 1px rgb(93, 93, 93);
+  padding: 20px 40px;
+  border-radius: 30px;
+  border-image: linear-gradient(##5a5a5a, #7a7a7a);
+ }
+
+ .congrats {
+  margin: 50px;
+  padding: 15px;
+  text-align: center;
+  background-color: #62f7ca;
+  border-radius: 45px;
+  color: #522296;
+ }
+
+  .congrats-container {
+    padding: 15px;
+  }
